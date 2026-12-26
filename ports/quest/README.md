@@ -4,11 +4,12 @@
 
 Standalone OpenXR + Vulkan VR port for Meta Quest 3 (arm64-v8a, Android API 30+,
 `io.github.juggymcnutty.dx.quest`, labeled **Deus Ex VR**). Runs natively on the
-headset with stereoscopic 3D rendering, exact 6DoF quaternion head tracking,
-sRGB color/gamma, exact asymmetric OpenXR frustum culling, world-locked menus
-with a 6DoF right-hand laser pointer, head-directed movement, 30-degree snap
-turning (toggleable to smooth turn), and decoupled 6DoF right-hand weapon aiming
-with a 3D laser sight.
+headset at 90% recommended eye resolution (~1856x1984 per eye) with 2x MSAA,
+stereoscopic 3D rendering, exact 6DoF quaternion head tracking, sRGB color/gamma,
+exact asymmetric OpenXR frustum culling, crisp 2x-scaled 1280x960 (4:3) OpenXR
+quad HUD/menus/conversations with 6DoF laser-pointer selection, head-directed
+movement, 30-degree snap turning (toggleable to smooth turn), 6DoF tracked 3D
+weapon viewmodels, converging 3D gold/cyan laser sight, and Quest Touch haptics.
 
 ## Build and run
 
@@ -72,7 +73,7 @@ from **App Library → Unknown Sources**.
 ## Verified
 
 - Verified on **Meta Quest 3** (Android API 34, Adreno 740 Vulkan):
-  - Stereoscopic 3D rendering, sRGB gamma/color, and wide-FOV culling.
+  - Stereoscopic 3D rendering at 90% eye resolution + 2x MSAA, sRGB gamma/color, and wide-FOV culling.
   - Exact 6DoF head tracking (yaw, pitch, roll, translation) in gameplay and cutscenes.
-  - World-locked menus with 6DoF right-hand laser pointer and recenter.
-  - Head-directed movement, snap/smooth turning, and 6DoF right-hand weapon aiming.
+  - Crisp 2x-scaled 1280x960 (4:3) HUD, world-locked menus, and perpendicular 8 m conversation dialogs with 6DoF right-hand laser-pointer selection.
+  - Head-directed movement, snap/smooth turning, 6DoF tracked 3D weapon viewmodels (+7 deg yaw aligned), converging 3D gold/cyan laser sight for pickups/aiming, and Quest Touch haptic feedback.

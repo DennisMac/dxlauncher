@@ -1,7 +1,7 @@
 {
   "RenderDevice": {
     "Type": "Vulkan",
-    "Antialias": "Off",
+    "Antialias": "2x",
     "UseVSync": true,
     "GammaCorrectScreenshots": true
   },
