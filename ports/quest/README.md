@@ -1,0 +1,78 @@
+# Meta Quest 3 (Standalone VR)
+
+## Status
+
+Standalone OpenXR + Vulkan VR port for Meta Quest 3 (arm64-v8a, Android API 30+,
+`io.github.juggymcnutty.dx.quest`, labeled **Deus Ex VR**). Runs natively on the
+headset with stereoscopic 3D rendering, exact 6DoF quaternion head tracking,
+sRGB color/gamma, exact asymmetric OpenXR frustum culling, world-locked menus
+with a 6DoF right-hand laser pointer, head-directed movement, 30-degree snap
+turning (toggleable to smooth turn), and decoupled 6DoF right-hand weapon aiming
+with a 3D laser sight.
+
+## Build and run
+
+From WSL2 Ubuntu (or Linux) in `port-ex-machina/`:
+
+```sh
+scripts/dx.sh deps  quest   # Android SDK/NDK/JDK, SDL3, and Khronos OpenXR loader 1.1.65
+scripts/dx.sh build quest   # launcher libs + DXEngine-quest (libmain.so with DXE_OPENXR=1)
+scripts/dx.sh stage quest   # produces build/quest/app/DeusEx.apk
+```
+
+Sideload to a Quest 3 connected via `adb`:
+
+```sh
+adb install -r build/quest/app/DeusEx.apk
+adb shell appops set io.github.juggymcnutty.dx.quest MANAGE_EXTERNAL_STORAGE allow
+```
+
+Copy your Deus Ex (1112fm) folders (`Help`, `Maps`, `Music`, `Sounds`, `System`,
+`Textures`) to `/sdcard/Games/DeusEx/` on the Quest 3, then launch **Deus Ex VR**
+from **App Library → Unknown Sources**.
+
+## Controls (Quest Touch)
+
+### Menus / Inventory / Conversations (world-locked panel)
+- **Right Controller Pointer:** Point at menu panel to aim cursor (thumbstick fallback)
+- **A / Right Trigger:** Left Click
+- **X / Left Trigger:** Right Click
+- **B / Y / Left Menu:** Escape / Back
+- **Left / Right Grips:** Scroll Up / Down
+- **Right Stick Click (R3):** Re-center menu panel in front of you
+
+### Gameplay
+- **Left Thumbstick:** Head-directed movement (`W/A/S/D`)
+- **Right Thumbstick Left / Right:** 30-degree Snap Turn (click **R3** to toggle Smooth Turn)
+- **Right Thumbstick Up / Down:** Previous / Next belt item
+- **Right Controller Aim:** 6DoF weapon aim & interact + 3D cyan laser sight
+- **Right Trigger / Left Trigger:** Fire / Use & Interact
+- **Right Grip / Left Grip:** Reload (`R`) / Light (`F12`)
+- **A / X / Y / L3:** Jump / Inventory / Goals & Notes / Crouch
+- **B / Left Menu:** Pause / Main Menu (`Escape`)
+
+## What differs from the branch it started from (`android`)
+
+- `ports/quest/port.sh`: Fetches Khronos `openxr_loader_for_android` 1.1.65 AAR,
+  bundles `libopenxr_loader.so`, sets package ID `io.github.juggymcnutty.dx.quest`,
+  and launches `DXActivity` directly in VR (`APK_LAUNCHER=0`).
+- `ports/quest/engine.cmake`: Enables `DXE_OPENXR=ON` and points `DXE_OPENXR_PREFIX`
+  to `deps/prefix/quest-openxr`.
+- `ports/quest/apk/AndroidManifest.xml` & `ports/quest/tools/apk.sh`: Adds Meta
+  Quest VR manifest features/metadata (`android.hardware.vr.headtracking`,
+  `com.oculus.supportedDevices`, `com.oculus.vr.focusaware`,
+  `com.oculus.intent.category.VR`) and Khronos OpenXR runtime broker queries.
+- `ports/quest/apk/java/.../DXActivity.java`: Defaults to `/sdcard/Games/DeusEx`
+  when started directly from Quest Unknown Sources.
+- `DXEngine-quest`: Adds `DXEngine/VR/OpenXRSystem.{h,cpp}`, `XR_KHR_vulkan_enable2`
+  hooks in `DXGPU`, sRGB OpenXR swapchain presentation in `VulkanRenderDevice`,
+  and exact quaternion 6DoF stereo rendering + OpenXR frustum culling in
+  `RenderSubsystem`, `RenderScene`, and `VisibleFrame`.
+
+## Verified
+
+- Verified on **Meta Quest 3** (Android API 34, Adreno 740 Vulkan):
+  - Stereoscopic 3D rendering, sRGB gamma/color, and wide-FOV culling.
+  - Exact 6DoF head tracking (yaw, pitch, roll, translation) in gameplay and cutscenes.
+  - World-locked menus with 6DoF right-hand laser pointer and recenter.
+  - Head-directed movement, snap/smooth turning, and 6DoF right-hand weapon aiming.
