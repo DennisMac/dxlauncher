@@ -6,10 +6,11 @@ Standalone OpenXR + Vulkan VR port for Meta Quest 3 (arm64-v8a, Android API 30+,
 `io.github.juggymcnutty.dx.quest`, labeled **Deus Ex VR**). Runs natively on the
 headset at 90% recommended eye resolution (~1856x1984 per eye) with 2x MSAA,
 stereoscopic 3D rendering, exact 6DoF quaternion head tracking, sRGB color/gamma,
-exact asymmetric OpenXR frustum culling, crisp 2x-scaled 1280x960 (4:3) OpenXR
+exact asymmetric OpenXR frustum culling, crisp 2x-scaled 4:3 OpenXR
 quad HUD/menus/conversations with 6DoF laser-pointer selection, head-directed
 movement, 30-degree snap turning (toggleable to smooth turn), 6DoF tracked 3D
-weapon viewmodels, converging 3D gold/cyan laser sight, and Quest Touch haptics.
+weapon viewmodels, converging 3D gold/cyan laser sight with pickup magnetism,
+an in-VR **Control Palette (`B`)** & **Virtual Keyboard (`Y` in UI)**, and Quest Touch haptics.
 
 ## Build and run
 
@@ -40,7 +41,8 @@ your PC or phone browser.
 - **Right Controller Pointer:** Point at menu panel to aim cursor (thumbstick fallback)
 - **A / Right Trigger:** Left Click
 - **X / Left Trigger:** Right Click
-- **B / Y / Left Menu:** Escape / Back
+- **B / Left Menu:** Escape / Back
+- **Y:** Toggle Virtual QWERTY Keyboard (for computer terminals, logins, and save names)
 - **Left / Right Grips:** Scroll Up / Down
 - **Right Stick Click (R3):** Re-center menu panel in front of you
 
@@ -48,11 +50,12 @@ your PC or phone browser.
 - **Left Thumbstick:** Head-directed movement (`W/A/S/D`)
 - **Right Thumbstick Left / Right:** 30-degree Snap Turn (click **R3** to toggle Smooth Turn)
 - **Right Thumbstick Up / Down:** Previous / Next belt item
-- **Right Controller Aim:** 6DoF weapon aim & interact + 3D cyan laser sight
+- **Right Controller Aim:** 6DoF weapon aim & interact + 3D cyan/gold laser sight
 - **Right Trigger / Left Trigger:** Fire / Use & Interact
-- **Right Grip / Left Grip:** Reload (`R`) / Light (`F12`)
-- **A / X / Y / L3:** Jump / Inventory / Goals & Notes / Crouch
-- **B / Left Menu:** Pause / Main Menu (`Escape`)
+- **Right Grip / Left Grip:** Reload (`;`) / Light (`F12`)
+- **A / X / Y / L3:** Jump / Inventory (`I`) / Goals & Notes (`G`) / Crouch (`X`)
+- **B:** Open/close **VR Control Palette** (pauses game; exposes Augmentations `F3`–`F12`, Belt Slots `1`–`0`, Switch Ammo, Toggle Scope/Laser, Drop Item, Holster, Walk/Run, Lean Left/Right, Quick Save/Load, Snap/Smooth Turn, HUD Opacity, Recenter, and Virtual Keyboard)
+- **Left Menu (`≡`):** Main Menu (`Escape`)
 
 ## What differs from the branch it started from (`android`)
 
