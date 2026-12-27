@@ -29,8 +29,10 @@ adb shell appops set io.github.juggymcnutty.dx.quest MANAGE_EXTERNAL_STORAGE all
 ```
 
 Copy your Deus Ex (1112fm) folders (`Help`, `Maps`, `Music`, `Sounds`, `System`,
-`Textures`) to `/sdcard/Games/DeusEx/` on the Quest 3, then launch **Deus Ex VR**
-from **App Library → Unknown Sources**.
+`Textures`) to `/sdcard/Games/DeusEx/` on the Quest 3 — or simply launch **Deus Ex VR**
+from **App Library → Unknown Sources** and use the built-in **Wi-Fi Game Loader**
+(`http://<Quest-IP>:8080`) to upload your Steam/GOG `Deus Ex` folder straight from
+your PC or phone browser.
 
 ## Controls (Quest Touch)
 

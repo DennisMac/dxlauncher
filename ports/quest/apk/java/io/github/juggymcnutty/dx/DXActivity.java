@@ -41,9 +41,25 @@ import org.libsdl.app.SDLActivity;
  */
 public class DXActivity extends SDLActivity {
     private static final String TAG = "DXActivity";
+    private boolean redirectedToLoader = false;
+
+    @Override
+    public void loadLibraries() throws UnsatisfiedLinkError {
+        if (redirectedToLoader)
+            throw new UnsatisfiedLinkError("Redirecting to Wi-Fi Game Loader");
+        super.loadLibraries();
+    }
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
+        boolean skipCheck = getIntent() != null && getIntent().getBooleanExtra("skip_wifi_check", false);
+        if (!skipCheck && !isProbe() && !WifiLoaderActivity.hasRequiredGameFiles()) {
+            redirectedToLoader = true;
+            super.onCreate(savedInstanceState);
+            startActivity(new Intent(this, WifiLoaderActivity.class));
+            finish();
+            return;
+        }
         try {
             prepareFiles();
             takeEnvironment(getIntent());
@@ -169,7 +185,7 @@ public class DXActivity extends SDLActivity {
     @Override
     protected void onDestroy() {
         super.onDestroy();
-        if (isFinishing())
+        if (isFinishing() && !redirectedToLoader)
             System.exit(0);
     }
 }
