@@ -47,14 +47,14 @@ your PC or phone browser.
 - **Right Stick Click (R3):** Re-center menu panel in front of you
 
 ### Gameplay
-- **Left Thumbstick:** Head-directed movement (`W/A/S/D`)
+- **Left Thumbstick:** Head-directed movement (analog walk on partial tilt, run on full tilt)
 - **Right Thumbstick Left / Right:** 30-degree Snap Turn (click **R3** to toggle Smooth Turn)
 - **Right Thumbstick Up / Down:** Previous / Next belt item
-- **Right Controller Aim:** 6DoF weapon aim & interact + 3D cyan/gold laser sight
-- **Right Trigger / Right Grip:** Fire / Use, Interact & Pick Up
-- **Left Trigger / Left Grip:** Reload (`;`) / Light (`F12`)
+- **Active Controller Aim:** 6DoF weapon aim & interact + 3D cyan/gold laser sight (Right or Left hand)
+- **Dominant Trigger / Grip:** Fire / Use, Interact & Pick Up (or re-equip last held item when hand is empty)
+- **Off-Hand Trigger / Grip:** Reload (`;`) / Light (`F12`)
 - **A / X / Y / L3:** Jump / Inventory (`I`) / Goals & Notes (`G`) / Crouch Toggle (`X`)
-- **B:** Open/close **VR Control Palette** (pauses game; exposes Augmentations `F3`–`F12`, Belt Slots `1`–`0`, Switch Ammo, Toggle Scope/Laser, Drop Item, Holster, Walk/Run, Lean Left/Right, Quick Save/Load, Snap/Smooth Turn, HUD Opacity, Recenter, and Virtual Keyboard)
+- **B:** Open/close **VR Control Palette** (pauses game; live Augmentation names & active status `F3`–`F12`, Belt Slots `1`–`0`, Switch Ammo, Toggle Scope/Laser, Drop Item, Holster, Walk/Run, Lean Left/Right, Quick Save/Load, Snap/Smooth Turn, HUD Opacity & **Auto-Hide HUD**, **Seated Height Offset**, **Left-Handed Mode**, live per-weapon **`ALIGN GUN`** calibrator, and Virtual Keyboard — all VR settings persist in `System/vr-settings.ini`)
 - **Left Menu (`≡`):** Main Menu (`Escape`)
 
 ## What differs from the branch it started from (`android`)
