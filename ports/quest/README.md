@@ -51,9 +51,9 @@ your PC or phone browser.
 - **Right Thumbstick Left / Right:** 30-degree Snap Turn (click **R3** to toggle Smooth Turn)
 - **Right Thumbstick Up / Down:** Previous / Next belt item
 - **Right Controller Aim:** 6DoF weapon aim & interact + 3D cyan/gold laser sight
-- **Right Trigger / Left Trigger:** Fire / Use & Interact
-- **Right Grip / Left Grip:** Reload (`;`) / Light (`F12`)
-- **A / X / Y / L3:** Jump / Inventory (`I`) / Goals & Notes (`G`) / Crouch (`X`)
+- **Right Trigger / Right Grip:** Fire / Use, Interact & Pick Up
+- **Left Trigger / Left Grip:** Reload (`;`) / Light (`F12`)
+- **A / X / Y / L3:** Jump / Inventory (`I`) / Goals & Notes (`G`) / Crouch Toggle (`X`)
 - **B:** Open/close **VR Control Palette** (pauses game; exposes Augmentations `F3`–`F12`, Belt Slots `1`–`0`, Switch Ammo, Toggle Scope/Laser, Drop Item, Holster, Walk/Run, Lean Left/Right, Quick Save/Load, Snap/Smooth Turn, HUD Opacity, Recenter, and Virtual Keyboard)
 - **Left Menu (`≡`):** Main Menu (`Escape`)
 
