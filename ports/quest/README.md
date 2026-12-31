@@ -47,14 +47,14 @@ your PC or phone browser.
 - **Right Stick Click (R3):** Re-center menu panel in front of you
 
 ### Gameplay
-- **Left Thumbstick:** Head-directed movement (analog walk on partial tilt, run on full tilt)
-- **Right Thumbstick Left / Right:** 30-degree Snap Turn (click **R3** to toggle Smooth Turn)
+- **Left Thumbstick:** Head-directed movement (analog walk on partial tilt, run on full tilt; climbs ladders smoothly using head pitch + stick direction)
+- **Right Thumbstick Left / Right:** Selectable Snap Turn (`15° / 30° / 45°`, click **R3** to toggle Smooth Turn)
 - **Right Thumbstick Up / Down:** Previous / Next belt item
-- **Active Controller Aim:** 6DoF weapon aim & interact + 3D cyan/gold laser sight (Right or Left hand)
-- **Dominant Trigger / Grip:** Fire / Use, Interact & Pick Up (or re-equip last held item when hand is empty)
-- **Off-Hand Trigger / Grip:** Reload (`;`) / Light (`F12`)
-- **A / X / Y / L3:** Jump / Inventory (`I`) / Goals & Notes (`G`) / Crouch Toggle (`X`)
-- **B:** Open/close **VR Control Palette** (pauses game; live Augmentation names & active status `F3`–`F12`, Belt Slots `1`–`0`, Switch Ammo, Toggle Scope/Laser, Drop Item, Holster, Walk/Run, Lean Left/Right, Quick Save/Load, Snap/Smooth Turn, HUD Opacity & **Auto-Hide HUD**, **Seated Height Offset**, **Left-Handed Mode**, live per-weapon **`ALIGN GUN`** calibrator, and Virtual Keyboard — all VR settings persist in `System/vr-settings.ini`)
+- **Active Controller Aim:** 6DoF weapon aim & interact + 3D cyan/gold laser sight (Right or Left hand); raise a scoped weapon to chin or Binoculars to eyes for native **4× VR optical zoom** with circular lens vignette (Sniper aperture tracks 6DoF aim)
+- **Dominant Trigger / Grip:** Fire / Use, Interact, Pick Up, Drop Carried Box, or re-equip last held item when hand is empty
+- **Off-Hand Trigger / Grip:** Reload (`;`) / Light (`F12`), or **Two-Handed Rifle Stabilization** when gripping near a rifle/shotgun/heavy weapon foregrip
+- **A / X / Y / L3:** Jump / Inventory (`I`) / Goals & Notes (`G`) / Crouch Toggle (`X`) + optional **Physical Crouch** (`DUCK: ON/OFF`)
+- **B:** Open/close **VR Control Palette** (pauses game; live Augmentation names & active status `F3`–`F12`, Belt Slots `1`–`0`, Switch Ammo, Toggle Scope/Laser, Drop Item, Holster, Walk/Run, Lean Left/Right, Quick Save/Load, Snap/Smooth Turn & Angles, HUD Opacity & **Auto-Hide HUD**, **Seated Height Offset**, **Left-Handed Mode**, **Physical Crouch**, live per-weapon **`ALIGN GUN`** calibrator, and Virtual Keyboard — all VR settings persist in `System/vr-settings.ini`)
 - **Left Menu (`≡`):** Main Menu (`Escape`)
 
 ## What differs from the branch it started from (`android`)
